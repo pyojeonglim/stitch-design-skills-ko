@@ -319,12 +319,12 @@ Stitch 안에서 디자인을 만들고·관리하고·다듬는 핵심 디자�
 
 | 스킬 | 설명 | 프롬프트 예시 |
 |---|---|---|
-| [stitch::code-to-design](plugins/stitch-design/skills/code-to-design/) | 프론트엔드 코드(React, Vue 등)를 HTML 추출 + 디자인 시스템 + 업로드를 거쳐 Stitch 디자인으로 변환 | *"/path/to/dashboard의 프론트엔드 코드를 'Dashboard-Migration-2026'이라는 Stitch 프로젝트에 업로드해 줘."* |
+| [stitch::code-to-design](plugins/stitch-design/skills/code-to-design/) | 프론트엔드 코드(React, Vue 등)를 HTML 추출 + 디자인 시스템 + 업로드를 거쳐 Stitch 디자인으로 변환 | *"`/path/to/dashboard`의 프론트엔드 코드를 'Dashboard-Migration-2026'이라는 Stitch 프로젝트에 업로드해 줘."* |
 | [stitch::generate-design](plugins/stitch-design/skills/generate-design/) | 텍스트나 이미지로 새 화면을 생성하고, 기존 화면을 편집하며, 디자인 변형을 만듦 | · *"연애·데이트 아이디어 모바일 앱의 탐색 탭을 만들어 줘."*<br>· *"로그인 화면에 'Remember Me' 체크박스를 넣고 버튼 색을 파란색으로 바꿔 줘."*<br>· *"홈 화면의 다크 모드·고밀도 레이아웃 변형 3개를 만들어 줘."* |
-| [stitch::manage-design-system](plugins/stitch-design/skills/manage-design-system/) | Stitch에서 디자인 시스템 관리 — DESIGN.md 업로드, 화면에 테마 적용 | *".stitch/DESIGN.md의 디자인 시스템을 업로드해서 모든 화면에 적용해 줘."* |
-| [stitch::extract-design-md](plugins/stitch-design/skills/extract-design-md/) | 프론트엔드 소스 코드에서 바로 종합 DESIGN.md 추출 | *"/src를 스캔해서 디자인 시스템을 .stitch/DESIGN.md로 추출해 줘."* |
-| [stitch::extract-static-html](plugins/stitch-design/skills/extract-static-html/) | 실행 중인 웹 앱에서 CSS·이미지를 인라인한 자체 완결형 정적 HTML 추출 | *"http://localhost:3000/profile의 정적 HTML 스냅샷을 뽑아 줘."* |
-| [stitch::upload-to-stitch](plugins/stitch-design/skills/upload-to-stitch/) | 로컬 에셋(이미지, 목업, HTML)을 Stitch 프로젝트에 업로드 | *".stitch/landing_page.html을 Stitch 프로젝트 projects/987654321에 업로드해 줘."* |
+| [stitch::manage-design-system](plugins/stitch-design/skills/manage-design-system/) | Stitch에서 디자인 시스템 관리 — DESIGN.md 업로드, 화면에 테마 적용 | *"`.stitch/DESIGN.md`의 디자인 시스템을 업로드해서 모든 화면에 적용해 줘."* |
+| [stitch::extract-design-md](plugins/stitch-design/skills/extract-design-md/) | 프론트엔드 소스 코드에서 바로 종합 DESIGN.md 추출 | *"`/src`를 스캔해서 디자인 시스템을 `.stitch/DESIGN.md`로 추출해 줘."* |
+| [stitch::extract-static-html](plugins/stitch-design/skills/extract-static-html/) | 실행 중인 웹 앱에서 CSS·이미지를 인라인한 자체 완결형 정적 HTML 추출 | *"`http://localhost:3000/profile`의 정적 HTML 스냅샷을 뽑아 줘."* |
+| [stitch::upload-to-stitch](plugins/stitch-design/skills/upload-to-stitch/) | 로컬 에셋(이미지, 목업, HTML)을 Stitch 프로젝트에 업로드 | *"`.stitch/landing_page.html`을 Stitch 프로젝트 `projects/987654321`에 업로드해 줘."* |
 
 ---
 
@@ -334,9 +334,9 @@ Stitch 디자인에서 코드를 생성하고 프레임워크를 연결하며 �
 
 | 스킬 | 설명 | 프롬프트 예시 |
 |---|---|---|
-| [stitch::react-components](plugins/stitch-build/skills/react-components/) | Stitch 화면을 자동 검증·디자인 토큰 일관성을 갖춘 React 컴포넌트 시스템으로 변환 | · *"Stitch 프로젝트 projects/123의 모든 화면을 React 컴포넌트로 바꿔 줘."*<br>· *"앱을 Stitch 프로젝트 13039335308618232534의 최신 변경에 맞춰 동기화해 줘."* |
-| [stitch::react-native](plugins/stitch-build/skills/react-native/) | Stitch HTML 디자인을 StyleSheet와 플랫폼별 코드를 갖춘 프로덕션용 React Native 컴포넌트로 변환 | · *"Stitch 디자인을 테마와 내비게이션이 제대로 된 React Native 컴포넌트로 변환해 줘."*<br>· *"앱을 Stitch 프로젝트 13039335308618232534의 최신 변경에 맞춰 동기화해 줘."* |
-| [remotion](plugins/stitch-build/skills/remotion/) | Stitch 프로젝트로 매끄러운 전환·줌 효과가 있는 워크스루 영상을 Remotion으로 생성 | *"Stitch 프로젝트 projects/456의 워크스루 영상을 만들어 줘."* |
+| [stitch::react-components](plugins/stitch-build/skills/react-components/) | Stitch 화면을 자동 검증·디자인 토큰 일관성을 갖춘 React 컴포넌트 시스템으로 변환 | · *"Stitch 프로젝트 `projects/123`의 모든 화면을 React 컴포넌트로 바꿔 줘."*<br>· *"앱을 Stitch 프로젝트 `13039335308618232534`의 최신 변경에 맞춰 동기화해 줘."* |
+| [stitch::react-native](plugins/stitch-build/skills/react-native/) | Stitch HTML 디자인을 StyleSheet와 플랫폼별 코드를 갖춘 프로덕션용 React Native 컴포넌트로 변환 | · *"Stitch 디자인을 테마와 내비게이션이 제대로 된 React Native 컴포넌트로 변환해 줘."*<br>· *"앱을 Stitch 프로젝트 `13039335308618232534`의 최신 변경에 맞춰 동기화해 줘."* |
+| [remotion](plugins/stitch-build/skills/remotion/) | Stitch 프로젝트로 매끄러운 전환·줌 효과가 있는 워크스루 영상을 Remotion으로 생성 | *"Stitch 프로젝트 `projects/456`의 워크스루 영상을 만들어 줘."* |
 | [shadcn-ui](plugins/stitch-build/skills/shadcn-ui/) | shadcn/ui 컴포넌트로 앱을 구축·통합하는 전문 가이드 | *"shadcn/ui를 설정하고 정렬·필터가 되는 데이터 테이블을 만들어 줘."* |
 | [react-vite-dashboard](plugins/stitch-build/skills/react-vite-dashboard/) | Stitch 화면을 TanStack Query, DESIGN.md 토큰, Web3 읽기 패턴을 갖춘 React + Vite 대시보드로 변환 | *"이 Stitch 화면과 DESIGN.md로 DeFi 포트폴리오 대시보드를 만들어 줘."* |
 
@@ -348,7 +348,7 @@ Stitch 디자인에서 코드를 생성하고 프레임워크를 연결하며 �
 
 | 스킬 | 설명 | 프롬프트 예시 |
 |---|---|---|
-| [design-md](plugins/stitch-utilities/skills/design-md/) | Stitch 프로젝트를 분석해 시맨틱 언어로 종합 DESIGN.md 파일 생성 | *"Stitch 프로젝트 projects/123을 분석해 DESIGN.md를 만들어 줘."* |
+| [design-md](plugins/stitch-utilities/skills/design-md/) | Stitch 프로젝트를 분석해 시맨틱 언어로 종합 DESIGN.md 파일 생성 | *"Stitch 프로젝트 `projects/123`을 분석해 DESIGN.md를 만들어 줘."* |
 | [enhance-prompt](plugins/stitch-utilities/skills/enhance-prompt/) | 막연한 UI 아이디어를 UI/UX 키워드가 들어간, Stitch에 최적화된 프롬프트로 다듬음 | *"이 프롬프트를 다듬어 줘: '설정 페이지 만들어 줘'."* |
 | [site-md](plugins/stitch-utilities/skills/site-md/) | 프로젝트 설명이나 사이트 요구사항을 분석해 Stitch Build Loop용 프로젝트 헌법(SITE.md)을 합성 | *"이 프로젝트 브리프를 분석해서 Stitch Build Loop용 SITE.md 헌법을 만들어 줘."* |
 | [stitch-loop](plugins/stitch-utilities/skills/stitch-loop/) | 프롬프트 하나로 자동 검증이 포함된 완전한 멀티페이지 웹사이트 생성 | *"Stitch로 5페이지 포트폴리오 웹사이트를 만들어 줘."* |
